@@ -13,6 +13,10 @@
       user-select: none;
     }
 
+    body.christmas-theme {
+      background-color: #829777;
+    }
+
     #ui-bar {
       position: absolute;
       top: 0;
@@ -32,6 +36,12 @@
       z-index: 20;
     }
 
+    body.christmas-theme #ui-bar {
+      background: linear-gradient(90deg, rgba(18, 45, 28, 0.96) 0%, rgba(92, 18, 22, 0.96) 50%, rgba(18, 45, 28, 0.96) 100%);
+      border-bottom: 2px solid #f4d06f;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+    }
+
     .mode-badge {
       background: #5c431d;
       border: 1px solid #e6b85c;
@@ -42,6 +52,21 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
       display: none;
+    }
+
+    .xmas-badge {
+      background: #8f1d24;
+      border: 1px solid #f4d06f;
+      color: #fff4d2;
+      padding: 3px 9px;
+      border-radius: 4px;
+      font-size: 12px;
+      letter-spacing: 0.4px;
+      display: none;
+    }
+
+    body.christmas-theme .xmas-badge {
+      display: inline-block;
     }
 
     .save-controls {
@@ -66,8 +91,33 @@
       background: #443822;
     }
 
+    .santa-test-btn {
+      display: none;
+      background: #5b2630;
+      border-color: #e6b85c;
+      color: #fff4d2;
+    }
+
+    .santa-test-btn:hover {
+      background: #7d2732;
+    }
+
     .sys-btn:active {
       transform: scale(0.97);
+    }
+
+    body.christmas-theme .sys-btn {
+      background: #1b432b;
+      border-color: #f4d06f;
+      color: #fff8e7;
+    }
+
+    body.christmas-theme .sys-btn:hover {
+      background: #8f1d24;
+    }
+
+    body.christmas-theme .santa-test-btn {
+      display: inline-block;
     }
 
     /* --- PANEL LATERAL IZQUIERDO DEL EDITOR --- */
@@ -89,6 +139,11 @@
       z-index: 15;
     }
 
+    body.christmas-theme #editor-sidebar {
+      background: linear-gradient(180deg, rgba(19, 44, 28, 0.96) 0%, rgba(28, 22, 24, 0.97) 100%);
+      border-right: 2px solid #f4d06f;
+    }
+
     #editor-sidebar::-webkit-scrollbar {
       width: 6px;
     }
@@ -103,6 +158,11 @@
       border: 1px solid #3a3226;
       border-radius: 6px;
       padding: 9px;
+    }
+
+    body.christmas-theme .ed-section {
+      border-color: rgba(244, 208, 111, 0.3);
+      background: rgba(255, 255, 255, 0.04);
     }
 
     .ed-sec-title {
@@ -146,6 +206,11 @@
       border-color: #ffd166;
       color: #fff;
       box-shadow: inset 0 0 0 1px rgba(255, 209, 102, 0.4);
+    }
+
+    body.christmas-theme .ed-btn.active {
+      background: #8f1d24;
+      border-color: #f4d06f;
     }
 
     .ed-btn.danger:hover {
@@ -222,6 +287,10 @@
       z-index: 50;
     }
 
+    body.christmas-theme #menu-overlay {
+      background: rgba(12, 24, 32, 0.72);
+    }
+
     .menu-modal {
       background: linear-gradient(180deg, #24201a 0%, #171512 100%);
       border: 2px solid #c59642;
@@ -232,6 +301,12 @@
       box-shadow: 0 18px 45px rgba(0, 0, 0, 0.75);
       text-align: center;
       color: #f5e6c8;
+    }
+
+    body.christmas-theme .menu-modal {
+      background: linear-gradient(180deg, #1b3b28 0%, #4d1419 100%);
+      border: 2px solid #f4d06f;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.75), 0 0 24px rgba(244, 208, 111, 0.28);
     }
 
     .menu-emblem {
@@ -253,6 +328,10 @@
       color: #b5a88e;
       margin-bottom: 22px;
       line-height: 1.45;
+    }
+
+    body.christmas-theme .menu-subtitle {
+      color: #f3e4c3;
     }
 
     .menu-actions {
@@ -295,6 +374,24 @@
       background: #755625;
     }
 
+    body.christmas-theme .menu-btn {
+      background: rgba(18, 42, 27, 0.9);
+      border-color: #f4d06f;
+    }
+
+    body.christmas-theme .menu-btn:hover {
+      background: #7c1c24;
+    }
+
+    body.christmas-theme .menu-btn.primary {
+      background: #9c1f27;
+      border-color: #ffe394;
+    }
+
+    body.christmas-theme .menu-btn.primary:hover {
+      background: #b8252f;
+    }
+
     .menu-btn.resume {
       background: #1f472d;
       border-color: #38a169;
@@ -331,6 +428,11 @@
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
     }
 
+    body.christmas-theme #status-toast {
+      background: rgba(20, 44, 28, 0.95);
+      border-color: #f4d06f;
+    }
+
     /* --- BARRA INFERIOR COMPACTA DE ACCIONES --- */
     #command-panel {
       position: absolute;
@@ -348,6 +450,11 @@
       box-sizing: border-box;
       border-top: 2px solid #a87b32;
       z-index: 12;
+    }
+
+    body.christmas-theme #command-panel {
+      background: linear-gradient(90deg, rgba(18, 45, 28, 0.96) 0%, rgba(74, 16, 20, 0.96) 50%, rgba(18, 45, 28, 0.96) 100%);
+      border-top: 2px solid #f4d06f;
     }
 
     #command-panel.with-sidebar {
@@ -404,6 +511,16 @@
     .cmd-btn:hover {
       background: #484848;
       border-color: #888;
+    }
+
+    body.christmas-theme .cmd-btn {
+      background: rgba(21, 52, 33, 0.95);
+      border-color: #d9b65c;
+    }
+
+    body.christmas-theme .cmd-btn:hover {
+      background: #8f1d24;
+      border-color: #ffe394;
     }
 
     .cmd-btn:disabled {
@@ -517,13 +634,15 @@
 <body>
 
   <div id="ui-bar">
+    <span id="xmas-mode-badge" class="xmas-badge">❄️ Navidad</span>
     <span id="editor-mode-badge" class="mode-badge">🗺️ Modo Editor</span>
     <div>🪵 Madera: <span id="res-wood">200</span></div>
     <div>🥩 Comida: <span id="res-food">200</span></div>
     <div>🟡 Oro: <span id="res-gold">0</span></div>
     <div>🪨 Piedra: <span id="res-stone">0</span></div>
-    <div>🧍 Población: <span id="pop-current">3</span> / <span id="pop-max">5</span></div>
+    <div><span id="pop-icon">🧍</span> Población: <span id="pop-current">3</span> / <span id="pop-max">5</span></div>
     <div class="save-controls">
+      <button class="sys-btn santa-test-btn" id="btn-test-santa" onclick="triggerSantaFlyby()" title="Iniciar ahora el sobrevuelo de prueba">🎅 Probar</button>
       <button class="sys-btn" id="btn-save-top" onclick="saveGameToFile()" title="Descargar archivo">💾 Guardar</button>
       <button class="sys-btn" id="btn-load-top" onclick="triggerLoadGame()" title="Cargar archivo">📂 Cargar</button>
       <button class="sys-btn" onclick="openMainMenu()" title="Abrir menú principal">☰ Menú</button>
@@ -641,9 +760,18 @@
   <canvas id="gameCanvas"></canvas>
 
   <script>
+    // --- DETECCIÓN AUTOMÁTICA DE TEMPORADA NAVIDEÑA (8 AL 25 DE DICIEMBRE) ---
+    function isChristmasSeason() {
+      const today = new Date();
+      return today.getMonth() === 11 && today.getDate() >= 8 && today.getDate() <= 25;
+    }
+    const IS_CHRISTMAS = isChristmasSeason();
+
     // --- REFERENCIAS DOM INICIALIZADAS AL PRINCIPIO ---
     const canvas = document.getElementById('gameCanvas');
     const ctx = canvas.getContext('2d');
+    const santaSleighImage = new Image();
+    santaSleighImage.src = 'assets/santa-sleigh.png';
     canvas.width = window.innerWidth;
     canvas.height = window.innerHeight;
 
@@ -658,19 +786,98 @@
     const editorSidebar = document.getElementById('editor-sidebar');
     const editorModeBadge = document.getElementById('editor-mode-badge');
 
+    // Aplicar estética navideña a la interfaz y textos si estamos del 8 al 25 de diciembre
+    if (IS_CHRISTMAS) {
+      document.body.classList.add('christmas-theme');
+      document.title = 'Age of Empires - Edición Navidad 🎄';
+      document.getElementById('pop-icon').innerText = '🎅';
+      document.getElementById('brush-NATURE-TREE').innerText = '🎄 Árbol Nav.';
+      document.getElementById('brush-ANIMAL-DEER').innerText = '🦌 Reno';
+      document.getElementById('brush-BUILDING-TOWN_CENTER').innerText = '🍫 Central';
+      document.getElementById('brush-UNIT-VILLAGER').innerText = '🧙 Gnomo';
+      document.getElementById('brush-UNIT-CLUBMAN').innerText = '🎅 Papá Noel';
+    }
+
+    // --- CLAROS NEVADOS Y COPOS AMBIENTALES (MODO NAVIDAD) ---
+    let snowClearings = [];
+    let snowflakes = [];
+
+    function generateSnowEnvironment() {
+      snowClearings = [];
+      snowflakes = [];
+      if (!IS_CHRISTMAS) return;
+
+      const w = canvas.width;
+      const h = canvas.height;
+      const clearingCount = Math.max(12, Math.round((w * h) / 65000));
+      for (let i = 0; i < clearingCount; i++) {
+        const clearing = {
+          x: Math.random() * w,
+          y: 50 + Math.random() * (h - 70),
+          rx: 48 + Math.random() * 88,
+          ry: 30 + Math.random() * 54,
+          alpha: 0.34 + Math.random() * 0.2,
+          contour: [],
+          sparkles: []
+        };
+        const vertexCount = 11 + Math.floor(Math.random() * 5);
+        for (let vertex = 0; vertex < vertexCount; vertex++) {
+          const angle = (vertex / vertexCount) * Math.PI * 2;
+          const radius = 0.72 + Math.random() * 0.42;
+          clearing.contour.push({
+            x: Math.cos(angle) * radius,
+            y: Math.sin(angle) * radius
+          });
+        }
+        for (let sparkle = 0; sparkle < 18; sparkle++) {
+          const angle = Math.random() * Math.PI * 2;
+          const radius = Math.sqrt(Math.random()) * 0.82;
+          clearing.sparkles.push({
+            x: Math.cos(angle) * radius,
+            y: Math.sin(angle) * radius,
+            r: 0.7 + Math.random() * 1.1,
+            alpha: 0.24 + Math.random() * 0.3
+          });
+        }
+        snowClearings.push(clearing);
+      }
+
+      for (let i = 0; i < 65; i++) {
+        snowflakes.push({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          r: 1.2 + Math.random() * 2.2,
+          vy: 0.35 + Math.random() * 0.75,
+          vx: (Math.random() - 0.5) * 0.45,
+          phase: Math.random() * Math.PI * 2
+        });
+      }
+    }
+
     window.addEventListener('resize', () => {
       canvas.width = window.innerWidth;
       canvas.height = window.innerHeight;
+      generateSnowEnvironment();
     });
 
     // --- ESPECIFICACIONES ---
     const UNIT_SPECS = {
-      VILLAGER: { name: 'Aldeano', maxHp: 30, attack: 2, speed: 2.5, cooldown: 1100, emoji: '🧍', radius: 12 },
-      CLUBMAN: { name: 'Soldado con garrote', maxHp: 40, attack: 5, speed: 2.7, cooldown: 950, emoji: '💂', radius: 12 }
+      VILLAGER: {
+        name: IS_CHRISTMAS ? 'Gnomo' : 'Aldeano',
+        maxHp: 30, attack: 2, speed: 2.5, cooldown: 1100,
+        emoji: IS_CHRISTMAS ? '🧙' : '🧍',
+        radius: 12
+      },
+      CLUBMAN: {
+        name: IS_CHRISTMAS ? 'Papá Noel' : 'Soldado con garrote',
+        maxHp: 40, attack: 5, speed: 2.7, cooldown: 950,
+        emoji: IS_CHRISTMAS ? '🎅' : '💂',
+        radius: 12
+      }
     };
 
     const BUILDING_SPECS = {
-      TOWN_CENTER: { name: 'Plaza Central', cost: 0, radius: 40, emoji: '🏛️', maxProgress: 300 },
+      TOWN_CENTER: { name: IS_CHRISTMAS ? 'Casa de Chocolate' : 'Plaza Central', cost: 0, radius: 40, emoji: IS_CHRISTMAS ? '🍫' : '🏛️', maxProgress: 300 },
       HOUSE: { name: 'Casa', cost: 30, radius: 20, emoji: '🛖', maxProgress: 100 },
       GRANARY: { name: 'Granero', cost: 120, radius: 30, emoji: '🌾', maxProgress: 200 },
       STORAGE_PIT: { name: 'Almacén Subt.', cost: 120, radius: 30, emoji: '🕳️', maxProgress: 200 },
@@ -680,14 +887,14 @@
     const BUILDABLE_KEYS = ['HOUSE', 'GRANARY', 'STORAGE_PIT', 'BARRACKS'];
 
     const NATURE_SPECS = {
-      TREE: { name: 'Árbol', emoji: '🌲', radius: 20, amount: 75 },
+      TREE: { name: IS_CHRISTMAS ? 'Árbol navideño' : 'Árbol', emoji: IS_CHRISTMAS ? '🎄' : '🌲', radius: 20, amount: 75 },
       BUSH: { name: 'Arbusto de bayas', emoji: '🫐', radius: 15, amount: 50 },
       GOLD: { name: 'Mina de oro', emoji: '🟡', radius: 15, amount: 100 },
       STONE: { name: 'Cantera piedra', emoji: '🪨', radius: 15, amount: 100 }
     };
 
     const ANIMAL_SPECS = {
-      DEER: { name: 'Ciervo', emoji: '🦌', maxHp: 12, foodAmount: 150, wanderSpeed: 1.1, fleeSpeed: 2.0, radius: 14, attack: 0, cooldown: 0, behavior: 'FLEE' },
+      DEER: { name: IS_CHRISTMAS ? 'Reno Rodolfo' : 'Ciervo', emoji: '🦌', maxHp: 12, foodAmount: 150, wanderSpeed: 1.1, fleeSpeed: 2.0, radius: 14, attack: 0, cooldown: 0, behavior: 'FLEE' },
       ELEPHANT: { name: 'Elefante', emoji: '🐘', maxHp: 100, foodAmount: 300, wanderSpeed: 0.8, fleeSpeed: 1.6, radius: 22, attack: 15, cooldown: 1800, behavior: 'ATTACK' }
     };
 
@@ -710,6 +917,9 @@
     let natureIdCounter = 500;
     let buildingIdCounter = 2000;
     let animalIdCounter = 5000;
+    let giftIdCounter = 9000;
+    let santaFlyby = null;
+    let nextSantaFlybyTime = 0;
 
     let nextDeerSpawnTime = Date.now() + 150000 + Math.random() * 210000;
     let nextElephantSpawnTime = Date.now() + 240000 + Math.random() * 240000;
@@ -733,7 +943,8 @@
       units: [],
       buildings: [],
       nature: [],
-      animals: []
+      animals: [],
+      gifts: []
     };
 
     // --- PROTECCIÓN CONTRA SALIDA ACCIDENTAL ---
@@ -742,12 +953,9 @@
       try {
         history.pushState({ aoeExitGuard: true }, '');
         historyGuardArmed = true;
-      } catch (err) {
-        // Algunos entornos restringidos no permiten pushState; beforeunload sigue activo
-      }
+      } catch (err) { }
     }
 
-    // 1. Aviso nativo al cerrar pestaña, recargar (F5/Ctrl+R) o cambiar de URL
     window.addEventListener('beforeunload', (e) => {
       if (hasActiveGame && !allowPageExit && !isDownloadingFile) {
         e.preventDefault();
@@ -756,7 +964,6 @@
       }
     });
 
-    // 2. Interceptar botón "Atrás" del navegador o ratón
     window.addEventListener('popstate', () => {
       if (hasActiveGame && !allowPageExit) {
         try {
@@ -824,7 +1031,8 @@
         id, type, x, y, destX: x, destY: y, radius: spec.radius, selected: false, state: 'IDLE',
         hp: spec.maxHp, maxHp: spec.maxHp, attack: spec.attack, cooldown: spec.cooldown,
         lastAttackTime: 0, swingUntil: 0, gatherTimer: 0, target: null,
-        carry: null, carryAmount: 0, dropOffTarget: null
+        carry: null, carryAmount: 0, dropOffTarget: null,
+        hatColor: (Math.floor(id) % 2 === 0) ? '#d62828' : '#1b8a3b'
       };
     }
 
@@ -906,7 +1114,7 @@
         }
       }
 
-      genClusters('TREE', 165, '🌲', 20, 75, 11, 190);
+      genClusters('TREE', 165, NATURE_SPECS.TREE.emoji, 20, 75, 11, 190);
       genClusters('BUSH', 40, '🫐', 15, 50, 4, 100);
       genClusters('GOLD', 16, '🟡', 15, 100, 3, 60);
       genClusters('STONE', 16, '🪨', 15, 100, 3, 60);
@@ -950,6 +1158,106 @@
       return animal;
     }
 
+    function spawnChristmasGift(x, y) {
+      const offsetX = Math.max(24, Math.min(window.innerWidth - 24, x + 24));
+      const offsetY = Math.max(66, Math.min(window.innerHeight - 70, y + 10));
+      gameObjects.gifts.push({
+        id: giftIdCounter++,
+        type: 'GIFT',
+        x: offsetX,
+        y: offsetY,
+        radius: 14,
+        emoji: '🎁',
+        selected: false
+      });
+    }
+
+    function scheduleSantaFlyby(now = Date.now()) {
+      nextSantaFlybyTime = now + (4 + Math.random() * 6) * 60 * 1000;
+      santaFlyby = null;
+    }
+
+    window.triggerSantaFlyby = function () {
+      if (!IS_CHRISTMAS) return;
+      if (isMenuOpen || isEditorMode || !hasActiveGame) {
+        showToast('🎅 Inicia una partida para probar el sobrevuelo.');
+        return;
+      }
+      if (santaFlyby) {
+        showToast('🎅 ¡Papá Noel ya está cruzando el mapa!');
+        return;
+      }
+      nextSantaFlybyTime = Date.now();
+      updateSantaFlyby(Date.now(), 16.67);
+    };
+
+    function updateSantaFlyby(now, dt) {
+      if (!IS_CHRISTMAS) return;
+      if (!santaFlyby && now >= nextSantaFlybyTime) {
+        const fromLeft = Math.random() < 0.5;
+        santaFlyby = {
+          x: fromLeft ? -150 : canvas.width + 150,
+          y: 92 + Math.random() * Math.max(20, Math.min(115, canvas.height * 0.16)),
+          direction: fromLeft ? 1 : -1,
+          speed: 2.4 + Math.random() * 0.7,
+          giftsToDrop: 2 + Math.floor(Math.random() * 4),
+          nextDropAt: now + 650,
+          lastDropAt: now
+        };
+        showToast('🎅 ¡Papá Noel está sobrevolando el mapa!');
+      }
+      if (!santaFlyby) return;
+
+      santaFlyby.x += santaFlyby.direction * santaFlyby.speed * (dt / 16.67);
+      if (santaFlyby.giftsToDrop > 0 && now >= santaFlyby.nextDropAt) {
+        const gift = {
+          id: giftIdCounter++, type: 'GIFT',
+          x: Math.max(24, Math.min(canvas.width - 24, santaFlyby.x + (Math.random() - 0.5) * Math.min(150, canvas.width * 0.18))),
+          y: santaFlyby.y + 22, radius: 14, emoji: '🎁', selected: false,
+          falling: true, fallSpeed: 1.5,
+          driftX: (Math.random() - 0.5) * 2.4,
+          groundY: 70 + Math.random() * Math.max(40, canvas.height - 150)
+        };
+        gameObjects.gifts.push(gift);
+        santaFlyby.giftsToDrop--;
+        santaFlyby.lastDropAt = now;
+        santaFlyby.nextDropAt = now + 700 + Math.random() * 600;
+      }
+      gameObjects.gifts.forEach(gift => {
+        if (!gift.falling) return;
+        gift.x = Math.max(20, Math.min(canvas.width - 20, gift.x + gift.driftX * (dt / 16.67)));
+        gift.y = Math.min(gift.groundY, gift.y + gift.fallSpeed * (dt / 16.67));
+        gift.fallSpeed += 0.12 * (dt / 16.67);
+        if (gift.y >= gift.groundY) gift.falling = false;
+      });
+
+      const offscreen = santaFlyby.direction > 0 ? santaFlyby.x > canvas.width + 180 : santaFlyby.x < -180;
+      if (offscreen && santaFlyby.giftsToDrop === 0) {
+        santaFlyby = null;
+        scheduleSantaFlyby(now);
+      }
+    }
+
+    function openMysteryGiftAtTownCenter(x, y) {
+      const rewards = [
+        { key: 'gold', label: 'Oro', icon: '🟡', amount: 50 },
+        { key: 'food', label: 'Comida', icon: '🥩', amount: 50 },
+        { key: 'stone', label: 'Piedra', icon: '🪨', amount: 50 },
+        { key: 'wood', label: 'Madera', icon: '🪵', amount: 50 }
+      ];
+      const reward = rewards[Math.floor(Math.random() * rewards.length)];
+      resources[reward.key] += reward.amount;
+      floatingTexts.push({
+        x,
+        y: y - 28,
+        text: `🎁 +${reward.amount} ${reward.icon}`,
+        color: '#ffe066',
+        createdAt: Date.now()
+      });
+      showToast(`🎁 ¡Regalo abierto en la Central! +${reward.amount} ${reward.icon} ${reward.label}`);
+      updateUI();
+    }
+
     function setEditorModeUI(enabled) {
       isEditorMode = enabled;
       editorSidebar.style.display = enabled ? 'flex' : 'none';
@@ -964,6 +1272,7 @@
       gameObjects.animals.forEach(a => a.selected = false);
       gameObjects.buildings.forEach(b => b.selected = false);
       gameObjects.nature.forEach(n => n.selected = false);
+      gameObjects.gifts.forEach(g => g.selected = false);
     }
 
     function initializeFreshWorld() {
@@ -980,6 +1289,9 @@
       natureIdCounter = 500;
       buildingIdCounter = 2000;
       animalIdCounter = 5000;
+      giftIdCounter = 9000;
+
+      generateSnowEnvironment();
 
       gameObjects = {
         units: [
@@ -988,10 +1300,11 @@
           createUnitData(3, 'VILLAGER', window.innerWidth / 2 + 50, window.innerHeight / 2 + 50)
         ],
         buildings: [
-          { id: 1000, type: 'TOWN_CENTER', x: window.innerWidth / 2, y: window.innerHeight / 2 - 50, radius: 40, emoji: '🏛️', selected: false, trainingQueue: [] }
+          { id: 1000, type: 'TOWN_CENTER', x: window.innerWidth / 2, y: window.innerHeight / 2 - 50, radius: 40, emoji: BUILDING_SPECS.TOWN_CENTER.emoji, selected: false, trainingQueue: [] }
         ],
         nature: generateNature(0),
-        animals: []
+        animals: [],
+        gifts: []
       };
 
       for (let i = 0; i < 8; i++) spawnWildAnimal('DEER');
@@ -999,6 +1312,7 @@
 
       nextDeerSpawnTime = now + 150000 + Math.random() * 210000;
       nextElephantSpawnTime = now + 240000 + Math.random() * 240000;
+      scheduleSantaFlyby(now);
       lastFrameTime = now;
 
       updateUI();
@@ -1036,11 +1350,12 @@
 
       if (resetToEmpty) {
         resources = { wood: 200, food: 200, gold: 0, stone: 0, popCurrent: 0, popMax: 5 };
-        gameObjects = { units: [], buildings: [], nature: [], animals: [] };
+        gameObjects = { units: [], buildings: [], nature: [], animals: [], gifts: [] };
         unitIdCounter = 100;
         natureIdCounter = 500;
         buildingIdCounter = 2000;
         animalIdCounter = 5000;
+        giftIdCounter = 9000;
       } else {
         clearAllSelections();
         recalculateEditorPopMax();
@@ -1067,7 +1382,7 @@
 
     window.editorClearAll = function () {
       if (!isEditorMode) return;
-      gameObjects = { units: [], buildings: [], nature: [], animals: [] };
+      gameObjects = { units: [], buildings: [], nature: [], animals: [], gifts: [] };
       recalculateEditorPopMax();
       updateUI();
       checkSelectionUI();
@@ -1086,6 +1401,7 @@
 
       nextDeerSpawnTime = now + 150000 + Math.random() * 210000;
       nextElephantSpawnTime = now + 240000 + Math.random() * 240000;
+      scheduleSantaFlyby(now);
       lastFrameTime = now;
       hasActiveGame = true;
       allowPageExit = false;
@@ -1113,7 +1429,8 @@
         gameObjects.nature,
         gameObjects.buildings,
         gameObjects.animals,
-        gameObjects.units
+        gameObjects.units,
+        gameObjects.gifts
       );
       return !allObstacles.some(obs => {
         if (ignoreEntity && obs === ignoreEntity) return false;
@@ -1126,6 +1443,12 @@
       if (uIdx !== -1) {
         gameObjects.units.splice(uIdx, 1);
         updateUI();
+        return true;
+      }
+      const gIdx = gameObjects.gifts.findIndex(g => Math.hypot(g.x - px, g.y - py) <= g.radius + 4);
+      if (gIdx !== -1) {
+        gameObjects.gifts.splice(gIdx, 1);
+        checkSelectionUI();
         return true;
       }
       const aIdx = gameObjects.animals.findIndex(a => Math.hypot(a.x - px, a.y - py) <= a.radius + 5);
@@ -1201,10 +1524,15 @@
         resumeHtml = `<button class="menu-btn resume" onclick="closeMainMenu()">${label}</button>`;
       }
 
+      const emblem = IS_CHRISTMAS ? '🎄' : '🏛️';
+      const subtitle = IS_CHRISTMAS
+        ? '❄️ Edición Especial de Navidad · 8 al 25 de Diciembre ❄️'
+        : 'Edición Web · Estrategia en Tiempo Real';
+
       menuModalContent.innerHTML = `
-                <div class="menu-emblem">🏛️</div>
+                <div class="menu-emblem">${emblem}</div>
                 <h1 class="menu-title">Age of Empires</h1>
-                <div class="menu-subtitle">Edición Web · Estrategia en Tiempo Real</div>
+                <div class="menu-subtitle">${subtitle}</div>
                 <div class="menu-actions">
                     ${resumeHtml}
                     <button class="menu-btn primary" onclick="startNewGame()">⚔️ Nueva partida</button>
@@ -1266,7 +1594,7 @@
       armHistoryGuard();
       isMenuOpen = false;
       menuOverlay.style.display = 'none';
-      showToast('⚔️ Nueva partida iniciada');
+      showToast(IS_CHRISTMAS ? '🎄 ¡Feliz Navidad! Nueva partida iniciada' : '⚔️ Nueva partida iniciada');
     };
 
     // --- SISTEMA DE GUARDADO Y CARGA (JSON + GZIP) ---
@@ -1276,6 +1604,7 @@
       if (gameObjects.buildings.includes(target)) return { kind: 'BUILDING', id: target.id };
       if (gameObjects.animals.includes(target)) return { kind: 'ANIMAL', id: target.id };
       if (gameObjects.units.includes(target)) return { kind: 'UNIT', id: target.id };
+      if (gameObjects.gifts.includes(target)) return { kind: 'GIFT', id: target.id };
       return null;
     }
 
@@ -1299,7 +1628,8 @@
           unitIdCounter,
           natureIdCounter,
           animalIdCounter,
-          buildingIdCounter
+          buildingIdCounter,
+          giftIdCounter
         },
         timers: {
           nextDeerSpawnInMs: isEditorMode ? (150000 + Math.random() * 210000) : Math.max(0, nextDeerSpawnTime - now),
@@ -1330,6 +1660,14 @@
           radius: n.radius,
           emoji: n.emoji,
           amount: n.amount
+        })),
+        gifts: gameObjects.gifts.map(g => ({
+          id: g.id,
+          type: g.type,
+          x: g.x,
+          y: g.y,
+          radius: g.radius,
+          emoji: g.emoji
         })),
         animals: gameObjects.animals.map(a => ({
           id: a.id,
@@ -1363,6 +1701,7 @@
           maxHp: u.maxHp,
           attack: u.attack,
           cooldown: u.cooldown,
+          hatColor: u.hatColor || '#d62828',
           attackCooldownElapsedMs: Math.max(0, now - (u.lastAttackTime || 0)),
           gatherElapsedMs: u.state === 'GATHERING' ? Math.max(0, now - (u.gatherTimer || now)) : 0,
           targetRef: encodeTargetReference(u.target),
@@ -1419,10 +1758,20 @@
         x: n.x,
         y: n.y,
         radius: n.radius,
-        emoji: n.emoji,
+        emoji: (IS_CHRISTMAS && n.type === 'TREE') ? '🎄' : n.emoji,
         amount: n.amount,
         selected: false
       }));
+
+      const gifts = Array.isArray(data.gifts) ? data.gifts.map(g => ({
+        id: g.id,
+        type: 'GIFT',
+        x: g.x,
+        y: g.y,
+        radius: g.radius || 14,
+        emoji: g.emoji || '🎁',
+        selected: false
+      })) : [];
 
       const animals = data.animals.map(a => ({
         id: a.id,
@@ -1462,6 +1811,7 @@
           maxHp: u.maxHp ?? spec.maxHp,
           attack: u.attack ?? spec.attack,
           cooldown: u.cooldown ?? spec.cooldown,
+          hatColor: u.hatColor || ((Math.floor(u.id) % 2 === 0) ? '#d62828' : '#1b8a3b'),
           lastAttackTime: now - (u.attackCooldownElapsedMs || 0),
           swingUntil: 0,
           gatherTimer: u.state === 'GATHERING' ? now - (u.gatherElapsedMs || 0) : 0,
@@ -1476,6 +1826,7 @@
       const natureMap = new Map(nature.map(n => [n.id, n]));
       const animalMap = new Map(animals.map(a => [a.id, a]));
       const unitMap = new Map(units.map(u => [u.id, u]));
+      const giftMap = new Map(gifts.map(g => [g.id, g]));
 
       data.animals.forEach((rawA, idx) => {
         if (rawA.targetUnitId != null) {
@@ -1500,23 +1851,26 @@
           else if (kind === 'BUILDING') unit.target = buildingMap.get(id) || null;
           else if (kind === 'ANIMAL') unit.target = animalMap.get(id) || null;
           else if (kind === 'UNIT') unit.target = unitMap.get(id) || null;
+          else if (kind === 'GIFT') unit.target = giftMap.get(id) || null;
 
-          if (!unit.target && ['MOVING_TO_GATHER', 'GATHERING', 'MOVING_TO_BUILD', 'BUILDING', 'MOVING_TO_ATTACK', 'ATTACKING'].includes(unit.state)) {
+          if (!unit.target && ['MOVING_TO_GATHER', 'GATHERING', 'MOVING_TO_BUILD', 'BUILDING', 'MOVING_TO_ATTACK', 'ATTACKING', 'MOVING_TO_GIFT'].includes(unit.state)) {
             unit.state = 'IDLE';
           }
         }
       });
 
-      gameObjects = { units, buildings, nature, animals };
+      gameObjects = { units, buildings, nature, animals, gifts };
 
       const maxUnitId = units.reduce((max, u) => Math.max(max, u.id || 0), 100);
       const maxNatId = nature.reduce((max, n) => Math.max(max, n.id || 0), 500);
       const maxBldId = buildings.reduce((max, b) => Math.max(max, b.id || 0), 2000);
       const maxAnimId = animals.reduce((max, a) => Math.max(max, a.id || 0), 5000);
+      const maxGiftId = gifts.reduce((max, g) => Math.max(max, g.id || 0), 9000);
       unitIdCounter = Math.max(data.counters?.unitIdCounter || 100, maxUnitId + 1);
       natureIdCounter = Math.max(data.counters?.natureIdCounter || 500, maxNatId + 1);
       buildingIdCounter = Math.max(data.counters?.buildingIdCounter || 2000, maxBldId + 1);
       animalIdCounter = Math.max(data.counters?.animalIdCounter || 5000, maxAnimId + 1);
+      giftIdCounter = Math.max(data.counters?.giftIdCounter || 9000, maxGiftId + 1);
 
       nextDeerSpawnTime = now + (data.timers?.nextDeerSpawnInMs ?? 180000);
       nextElephantSpawnTime = now + (data.timers?.nextElephantSpawnInMs ?? 300000);
@@ -1644,12 +1998,15 @@
       if (placingBuilding) return;
 
       const selUnits = gameObjects.units.filter(u => u.selected);
+      const selGifts = gameObjects.gifts.filter(g => g.selected);
       const selAnimals = gameObjects.animals.filter(a => a.selected);
       const selNat = gameObjects.nature.filter(n => n.selected);
       const selBld = gameObjects.buildings.filter(b => b.selected);
 
       if (selUnits.length > 0) {
         cmdPanel.style.display = 'flex'; renderUnitMenu(selUnits);
+      } else if (selGifts.length > 0) {
+        attackTargeting = false; cmdPanel.style.display = 'flex'; renderGiftMenu(selGifts[0]);
       } else if (selAnimals.length > 0) {
         attackTargeting = false; cmdPanel.style.display = 'flex'; renderAnimalMenu(selAnimals[0]);
       } else if (selBld.length > 0) {
@@ -1673,7 +2030,14 @@
       if (carryType === 'FOOD') return '🥩';
       if (carryType === 'GOLD') return '🟡';
       if (carryType === 'STONE') return '🪨';
+      if (carryType === 'GIFT') return '🎁';
       return '';
+    }
+
+    function renderGiftMenu() {
+      cmdTitle.innerText = '🎁 Regalo Misterioso';
+      cmdInfo.innerHTML = `<span class="unit-subinfo">Envía un ${IS_CHRISTMAS ? 'gnomo' : 'aldeano'} con clic derecho para llevarlo a la central y descubrir qué contiene (+50 🪵 / 🥩 / 🟡 / 🪨).</span>`;
+      cmdButtons.innerHTML = '';
     }
 
     function renderUnitMenu(selUnits) {
@@ -1689,8 +2053,12 @@
 
         let carryPill = '';
         if (u.type === 'VILLAGER') {
-          const icon = u.carryAmount > 0 ? ` ${getCarryIcon(u.carry)}` : '';
-          carryPill = `<span class="stat-pill">🎒 <strong>${u.carryAmount}/${MAX_CARRY}</strong>${icon}</span>`;
+          if (u.carry === 'GIFT') {
+            carryPill = `<span class="stat-pill">🎁 <strong>Regalo misterioso</strong></span>`;
+          } else {
+            const icon = u.carryAmount > 0 ? ` ${getCarryIcon(u.carry)}` : '';
+            carryPill = `<span class="stat-pill">🎒 <strong>${u.carryAmount}/${MAX_CARRY}</strong>${icon}</span>`;
+          }
         }
 
         cmdInfo.innerHTML = `
@@ -1702,9 +2070,11 @@
                     ${carryPill}
                 `;
       } else {
+        const vilPlural = IS_CHRISTMAS ? 'Gnomos' : 'Aldeanos';
+        const solPlural = IS_CHRISTMAS ? 'Papá Noeles' : 'Soldados';
         cmdTitle.innerText = villagers.length > 0 && clubmen.length > 0
-          ? `Grupo (${villagers.length} Ald., ${clubmen.length} Sold.)`
-          : (villagers.length > 0 ? `Aldeanos (${villagers.length})` : `Soldados (${clubmen.length})`);
+          ? `Grupo (${villagers.length} ${vilPlural}, ${clubmen.length} ${solPlural})`
+          : (villagers.length > 0 ? `${vilPlural} (${villagers.length})` : `${solPlural} (${clubmen.length})`);
 
         const chips = selUnits.map(u => {
           const icon = UNIT_SPECS[u.type].emoji;
@@ -1742,13 +2112,14 @@
         cmdTitle.innerText = `🍖 ${spec.name} (Cazado)`;
         cmdInfo.innerHTML = `
                     <span class="resource-info">🥩 Comida restante: <strong id="panel-res-amount" style="color:#d4af37;">${animal.foodAmount}</strong></span>
-                    <span class="unit-subinfo">Clic derecho con aldeanos para recolectar</span>
+                    <span class="unit-subinfo">Clic derecho con ${IS_CHRISTMAS ? 'gnomos' : 'aldeanos'} para recolectar</span>
                 `;
       } else {
         const pct = Math.max(0, (animal.hp / animal.maxHp) * 100);
         const color = getHpColor(animal.hp, animal.maxHp);
         cmdTitle.innerText = `${spec.emoji} ${spec.name}`;
         const hostileTag = spec.behavior === 'ATTACK' ? `<span class="stat-pill" style="color:#ff8080; border-color:#7a3b3b;">⚠️ Hostil (Daño ${spec.attack})</span>` : '';
+        const giftTag = (IS_CHRISTMAS && animal.animalType === 'ELEPHANT') ? `<span class="stat-pill" style="color:#ffe066; border-color:#c59642;">🎁 Suelta regalo</span>` : '';
         const dragHint = isEditorMode ? `<span class="unit-subinfo">Arrastra para mover</span>` : '';
 
         cmdInfo.innerHTML = `
@@ -1758,6 +2129,7 @@
                     </span>
                     <span class="stat-pill">🥩 Caza: <strong>${animal.foodAmount}</strong></span>
                     ${hostileTag}
+                    ${giftTag}
                     ${dragHint}
                 `;
       }
@@ -1770,6 +2142,7 @@
       if (!isEditorMode) return;
       gameObjects.animals = gameObjects.animals.filter(a => !a.selected);
       gameObjects.nature = gameObjects.nature.filter(n => !n.selected);
+      gameObjects.gifts = gameObjects.gifts.filter(g => !g.selected);
       checkSelectionUI();
     };
 
@@ -1862,7 +2235,7 @@
 
     function renderBuildingMenu(b) {
       const names = {
-        TOWN_CENTER: '🏛️ Plaza Central',
+        TOWN_CENTER: IS_CHRISTMAS ? '🍫 Casa de Chocolate' : '🏛️ Plaza Central',
         HOUSE: '🛖 Casa',
         GRANARY: '🌾 Granero',
         STORAGE_PIT: '🕳️ Almacén Subt.',
@@ -1886,9 +2259,10 @@
       if (b.type === 'TOWN_CENTER') {
         let disabled = resources.food < 50 || popFull;
         let reason = popFull ? "(Límite Pob.)" : "(50 🥩 · 30s)";
-        cmdInfo.innerHTML = hasQueue ? buildTrainingInfoHtml(b) : `<span class="unit-subinfo">Centro urbano y entrega de recursos</span>`;
+        const vilLabel = IS_CHRISTMAS ? '🧙 Crear Gnomo' : '🧍 Crear Aldeano';
+        cmdInfo.innerHTML = hasQueue ? buildTrainingInfoHtml(b) : `<span class="unit-subinfo">Centro urbano, entrega de recursos${IS_CHRISTMAS ? ' y regalos' : ''}</span>`;
         cmdButtons.innerHTML = `
-                    <button class="cmd-btn" ${disabled ? 'disabled' : ''} onclick="createVillager()">🧍 Crear Aldeano ${reason}</button>
+                    <button class="cmd-btn" ${disabled ? 'disabled' : ''} onclick="createVillager()">${vilLabel} ${reason}</button>
                     ${cancelQueueBtn}
                     ${destroyBtn}
                 `;
@@ -1896,9 +2270,10 @@
       else if (b.type === 'BARRACKS') {
         let disabled = resources.food < 50 || popFull;
         let reason = popFull ? "(Límite Pob.)" : "(50 🥩 · 30s)";
+        const solLabel = IS_CHRISTMAS ? '🎅 Reclutar Papá Noel' : '💂 Soldado con garrote';
         cmdInfo.innerHTML = hasQueue ? buildTrainingInfoHtml(b) : `<span class="unit-subinfo">Entrenamiento de infantería</span>`;
         cmdButtons.innerHTML = `
-                    <button class="cmd-btn" ${disabled ? 'disabled' : ''} onclick="createClubman()">💂 Soldado con garrote ${reason}</button>
+                    <button class="cmd-btn" ${disabled ? 'disabled' : ''} onclick="createClubman()">${solLabel} ${reason}</button>
                     ${cancelQueueBtn}
                     ${destroyBtn}
                 `;
@@ -2102,6 +2477,13 @@
       gameObjects.animals.forEach(a => {
         if (a.state !== 'CARCASS' && a.hp <= 0) {
           a.hp = 0; a.state = 'CARCASS'; a.emoji = '🍖'; a.target = null;
+
+          // En Navidad, al cazar un elefante suelta además un regalo misterioso
+          if (IS_CHRISTMAS && a.animalType === 'ELEPHANT') {
+            spawnChristmasGift(a.x, a.y);
+            showToast('🎁 ¡El elefante ha soltado un regalo! Llévalo a la central.');
+          }
+
           gameObjects.units.forEach(u => {
             if (u.target && u.target.id === a.id) {
               if (u.type === 'VILLAGER') {
@@ -2147,7 +2529,7 @@
           deleteSelectedUnits();
         } else if (gameObjects.buildings.some(b => b.selected)) {
           deleteSelectedBuilding();
-        } else if (isEditorMode && (gameObjects.animals.some(a => a.selected) || gameObjects.nature.some(n => n.selected))) {
+        } else if (isEditorMode && (gameObjects.animals.some(a => a.selected) || gameObjects.nature.some(n => n.selected) || gameObjects.gifts.some(g => g.selected))) {
           deleteSelectedEditorEntity();
         }
         return;
@@ -2184,14 +2566,18 @@
             let uClick = gameObjects.units.find(u => Math.hypot(u.x - mouse.x, u.y - mouse.y) <= u.radius + 3);
             if (uClick) { uClick.selected = true; picked = uClick; }
             else {
-              let aClick = gameObjects.animals.find(a => Math.hypot(a.x - mouse.x, a.y - mouse.y) <= a.radius + 4);
-              if (aClick) { aClick.selected = true; picked = aClick; }
+              let gClick = gameObjects.gifts.find(g => Math.hypot(g.x - mouse.x, g.y - mouse.y) <= g.radius + 4);
+              if (gClick) { gClick.selected = true; picked = gClick; }
               else {
-                let bClick = gameObjects.buildings.find(b => Math.hypot(b.x - mouse.x, b.y - mouse.y) <= b.radius + 3);
-                if (bClick) { bClick.selected = true; picked = bClick; }
+                let aClick = gameObjects.animals.find(a => Math.hypot(a.x - mouse.x, a.y - mouse.y) <= a.radius + 4);
+                if (aClick) { aClick.selected = true; picked = aClick; }
                 else {
-                  let nClick = gameObjects.nature.find(n => Math.hypot(n.x - mouse.x, n.y - mouse.y) <= n.radius + 3);
-                  if (nClick) { nClick.selected = true; picked = nClick; }
+                  let bClick = gameObjects.buildings.find(b => Math.hypot(b.x - mouse.x, b.y - mouse.y) <= b.radius + 3);
+                  if (bClick) { bClick.selected = true; picked = bClick; }
+                  else {
+                    let nClick = gameObjects.nature.find(n => Math.hypot(n.x - mouse.x, n.y - mouse.y) <= n.radius + 3);
+                    if (nClick) { nClick.selected = true; picked = nClick; }
+                  }
                 }
               }
             }
@@ -2231,7 +2617,7 @@
 
         if (placingBuilding) {
           const spec = BUILDING_SPECS[placingBuilding];
-          let isBlocked = [].concat(gameObjects.nature, gameObjects.buildings, gameObjects.animals)
+          let isBlocked = [].concat(gameObjects.nature, gameObjects.buildings, gameObjects.animals, gameObjects.gifts)
             .some(obs => Math.hypot(mouse.x - obs.x, mouse.y - obs.y) < spec.radius + obs.radius);
 
           if (resources.wood >= spec.cost && !isBlocked) {
@@ -2274,7 +2660,21 @@
           });
         }
 
-        // Clic derecho animal
+        // 1. Clic derecho sobre regalo misterioso
+        const cGift = gameObjects.gifts.find(g => Math.hypot(g.x - mouse.x, g.y - mouse.y) <= g.radius + 6);
+        if (cGift && selVils.length > 0) {
+          selVils.forEach(v => {
+            v.state = 'MOVING_TO_GIFT';
+            v.target = cGift;
+            v.destX = cGift.x;
+            v.destY = cGift.y;
+          });
+          moveSoldiersToPoint(cGift.x, cGift.y + 22);
+          triggerActionFeedback(cGift.x, cGift.y, cGift.radius);
+          return;
+        }
+
+        // 2. Clic derecho animal
         const cAnimal = gameObjects.animals.find(a => Math.hypot(a.x - mouse.x, a.y - mouse.y) <= a.radius + 5);
         if (cAnimal) {
           if (cAnimal.state !== 'CARCASS') {
@@ -2293,7 +2693,7 @@
           }
         }
 
-        // Clic derecho edificio
+        // 3. Clic derecho edificio
         const cBld = gameObjects.buildings.find(b => Math.hypot(b.x - mouse.x, b.y - mouse.y) < b.radius);
         if (cBld) {
           if (cBld.type === 'FOUNDATION' && selVils.length > 0) {
@@ -2309,7 +2709,11 @@
           else if (['TOWN_CENTER', 'GRANARY', 'STORAGE_PIT'].includes(cBld.type) && selVils.length > 0) {
             let forced = false;
             selVils.forEach((v, i) => {
-              if (v.carryAmount > 0) {
+              if (v.carry === 'GIFT' && cBld.type === 'TOWN_CENTER') {
+                v.state = 'RETURNING_GIFT'; v.dropOffTarget = cBld; v.target = null;
+                v.destX = cBld.x; v.destY = cBld.y;
+                forced = true;
+              } else if (v.carryAmount > 0 && v.carry !== 'GIFT') {
                 let accepts = (cBld.type === 'TOWN_CENTER') || (cBld.type === 'GRANARY' && v.carry === 'FOOD') || (cBld.type === 'STORAGE_PIT' && ['WOOD', 'GOLD', 'STONE'].includes(v.carry));
                 if (accepts) {
                   v.state = 'RETURNING'; v.dropOffTarget = cBld; v.target = null;
@@ -2327,7 +2731,7 @@
           }
         }
 
-        // Clic derecho recurso
+        // 4. Clic derecho recurso
         const cNat = gameObjects.nature.find(n => Math.hypot(n.x - mouse.x, n.y - mouse.y) < n.radius);
         if (cNat && selVils.length > 0) {
           selVils.forEach((v, i) => {
@@ -2340,7 +2744,7 @@
           return;
         }
 
-        // Movimiento normal
+        // 5. Movimiento normal
         selUnits.forEach((u, i) => {
           u.state = 'MOVING'; u.target = null;
           let ox = 0, oy = 0;
@@ -2373,14 +2777,18 @@
           let uClick = gameObjects.units.find(u => Math.hypot(u.x - mouse.x, u.y - mouse.y) < u.radius);
           if (uClick) uClick.selected = true;
           else {
-            let aClick = gameObjects.animals.find(a => Math.hypot(a.x - mouse.x, a.y - mouse.y) <= a.radius + 4);
-            if (aClick) aClick.selected = true;
+            let gClick = gameObjects.gifts.find(g => Math.hypot(g.x - mouse.x, g.y - mouse.y) <= g.radius + 4);
+            if (gClick) gClick.selected = true;
             else {
-              let bClick = gameObjects.buildings.find(b => Math.hypot(b.x - mouse.x, b.y - mouse.y) < b.radius);
-              if (bClick) bClick.selected = true;
+              let aClick = gameObjects.animals.find(a => Math.hypot(a.x - mouse.x, a.y - mouse.y) <= a.radius + 4);
+              if (aClick) aClick.selected = true;
               else {
-                let nClick = gameObjects.nature.find(n => Math.hypot(n.x - mouse.x, n.y - mouse.y) < n.radius);
-                if (nClick) nClick.selected = true;
+                let bClick = gameObjects.buildings.find(b => Math.hypot(b.x - mouse.x, b.y - mouse.y) < b.radius);
+                if (bClick) bClick.selected = true;
+                else {
+                  let nClick = gameObjects.nature.find(n => Math.hypot(n.x - mouse.x, n.y - mouse.y) < n.radius);
+                  if (nClick) nClick.selected = true;
+                }
               }
             }
           }
@@ -2402,6 +2810,18 @@
       } else {
         entity.x = entity.destX; entity.y = entity.destY; return true;
       }
+    }
+
+    function updateSnowflakes() {
+      if (!IS_CHRISTMAS) return;
+      const w = canvas.width, h = canvas.height;
+      snowflakes.forEach(f => {
+        f.y += f.vy;
+        f.x += f.vx + Math.sin(Date.now() / 1200 + f.phase) * 0.22;
+        if (f.y > h) { f.y = 46; f.x = Math.random() * w; }
+        if (f.x < 0) f.x = w;
+        if (f.x > w) f.x = 0;
+      });
     }
 
     function updateBuildingTraining(dt) {
@@ -2492,6 +2912,8 @@
 
     function update() {
       const now = Date.now();
+      updateSnowflakes();
+
       if (isMenuOpen || isEditorMode) {
         actionFeedbacks = actionFeedbacks.filter(fb => now - fb.createdAt < fb.duration);
         return;
@@ -2503,6 +2925,7 @@
 
       updateBuildingTraining(dt);
       updateWildAnimals(now);
+      updateSantaFlyby(now, dt);
 
       // 3. LÓGICA DE ESTADOS DE UNIDADES
       gameObjects.units.forEach(u => {
@@ -2549,13 +2972,63 @@
           }
         }
         else if (u.type === 'VILLAGER') {
-          if (u.state === 'MOVING_TO_GATHER') {
+          if (u.state === 'MOVING_TO_GIFT') {
+            if (!u.target || !gameObjects.gifts.includes(u.target)) {
+              u.state = 'IDLE'; u.target = null; return;
+            }
+            if (Math.hypot(u.target.x - u.x, u.target.y - u.y) <= u.target.radius + 18) {
+              // Recoger el regalo del suelo
+              const pickedGift = u.target;
+              gameObjects.gifts = gameObjects.gifts.filter(g => g.id !== pickedGift.id);
+              u.carry = 'GIFT';
+              u.carryAmount = 1;
+              u.target = null;
+
+              const tc = getClosestDropOff(u, 'GIFT');
+              if (tc) {
+                u.state = 'RETURNING_GIFT';
+                u.dropOffTarget = tc;
+                u.destX = tc.x;
+                u.destY = tc.y;
+              } else {
+                u.state = 'IDLE';
+              }
+              uiNeedsRefresh = true;
+            } else {
+              u.destX = u.target.x; u.destY = u.target.y; moveEntity(u, speed);
+            }
+          }
+          else if (u.state === 'RETURNING_GIFT') {
+            if (!u.dropOffTarget || !gameObjects.buildings.includes(u.dropOffTarget)) {
+              u.dropOffTarget = getClosestDropOff(u, 'GIFT');
+            }
+            if (u.dropOffTarget && Math.hypot(u.dropOffTarget.x - u.x, u.dropOffTarget.y - u.y) <= u.dropOffTarget.radius + 18) {
+              u.carry = null;
+              u.carryAmount = 0;
+              u.state = 'IDLE';
+              openMysteryGiftAtTownCenter(u.dropOffTarget.x, u.dropOffTarget.y);
+              u.dropOffTarget = null;
+            } else if (u.dropOffTarget) {
+              u.destX = u.dropOffTarget.x; u.destY = u.dropOffTarget.y;
+              moveEntity(u, speed);
+            } else {
+              u.state = 'IDLE';
+            }
+          }
+          else if (u.state === 'MOVING_TO_GATHER') {
             if (!isGatherableTargetValid(u.target)) {
               const nextTarget = findNearbySameResource(u.target);
               if (nextTarget) { u.target = nextTarget; } else { u.state = 'IDLE'; u.target = null; return; }
             }
 
             if (Math.hypot(u.target.x - u.x, u.target.y - u.y) <= u.target.radius + 18) {
+              if (u.carry === 'GIFT') {
+                const tc = getClosestDropOff(u, 'GIFT');
+                if (tc) { u.state = 'RETURNING_GIFT'; u.dropOffTarget = tc; u.destX = tc.x; u.destY = tc.y; }
+                else { u.state = 'IDLE'; }
+                return;
+              }
+
               const targetResType = getTargetResourceCategory(u.target);
               const isFull = u.carryAmount >= MAX_CARRY;
               const isDifferentCarry = u.carryAmount > 0 && u.carry !== targetResType;
@@ -2699,8 +3172,258 @@
         a.y = Math.max(55 + a.radius, Math.min(window.innerHeight - a.radius - 60, a.y));
       });
 
-      floatingTexts = floatingTexts.filter(ft => now - ft.createdAt < 750);
+      floatingTexts = floatingTexts.filter(ft => now - ft.createdAt < 900);
       actionFeedbacks = actionFeedbacks.filter(fb => now - fb.createdAt < fb.duration);
+    }
+
+    // --- FUNCIONES DE DIBUJO NAVIDEÑO ---
+    function drawChristmasTree(x, y, now, id) {
+      // Una acumulación pequeña de nieve integra los árboles con el terreno nevado.
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(x - 15, y + 13);
+      ctx.quadraticCurveTo(x - 12, y + 8, x - 7, y + 12);
+      ctx.quadraticCurveTo(x, y + 7, x + 5, y + 12);
+      ctx.quadraticCurveTo(x + 13, y + 9, x + 16, y + 14);
+      ctx.quadraticCurveTo(x + 5, y + 18, x - 15, y + 13);
+      ctx.fillStyle = 'rgba(238, 248, 250, 0.88)';
+      ctx.fill();
+      ctx.restore();
+
+      ctx.font = '32px Arial';
+      ctx.fillText('🎄', x, y);
+
+      // Estrella brillante en la punta
+      const starPulse = 0.75 + Math.sin(now / 260 + id) * 0.25;
+      ctx.save();
+      ctx.globalAlpha = starPulse;
+      ctx.font = '11px Arial';
+      ctx.fillText('⭐', x, y - 16);
+      ctx.restore();
+
+      // Luces parpadeantes sobre el árbol
+      const lightColors = ['#ff4d4d', '#ffd166', '#4cc9f0', '#ff9f1c'];
+      const offsets = [
+        { dx: -6, dy: -4 },
+        { dx: 5, dy: -2 },
+        { dx: -4, dy: 6 },
+        { dx: 7, dy: 7 }
+      ];
+      offsets.forEach((pt, idx) => {
+        const blink = Math.sin(now / 320 + id + idx * 1.7) > -0.2;
+        if (blink) {
+          ctx.beginPath();
+          ctx.arc(x + pt.dx, y + pt.dy, 2, 0, Math.PI * 2);
+          ctx.fillStyle = lightColors[(id + idx) % lightColors.length];
+          ctx.fill();
+        }
+      });
+    }
+
+    function drawChocolateTownCenter(x, y, now) {
+      ctx.save();
+      ctx.translate(x, y);
+
+      // Sombra suave
+      ctx.beginPath();
+      ctx.ellipse(0, 26, 36, 11, 0, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(0, 0, 0, 0.28)';
+      ctx.fill();
+
+      // Paredes de chocolate / galleta de jengibre
+      ctx.fillStyle = '#5c3317';
+      ctx.strokeStyle = '#3b1e0a';
+      ctx.lineWidth = 2;
+      ctx.fillRect(-26, -6, 52, 30);
+      ctx.strokeRect(-26, -6, 52, 30);
+
+      // Tejado triangular de chocolate oscuro
+      ctx.beginPath();
+      ctx.moveTo(-33, -4);
+      ctx.lineTo(0, -34);
+      ctx.lineTo(33, -4);
+      ctx.closePath();
+      ctx.fillStyle = '#3e1f0d';
+      ctx.fill();
+      ctx.stroke();
+
+      // Glaseado blanco / nieve en el borde del tejado
+      ctx.beginPath();
+      ctx.moveTo(-32, -4);
+      ctx.lineTo(0, -33);
+      ctx.lineTo(32, -4);
+      ctx.strokeStyle = '#ffffff';
+      ctx.lineWidth = 5;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      ctx.stroke();
+
+      // Puerta de barquillo / caramelo
+      ctx.fillStyle = '#8b4513';
+      ctx.beginPath();
+      ctx.roundRect(-8, 5, 16, 19, [8, 8, 0, 0]);
+      ctx.fill();
+      ctx.strokeStyle = '#fff5e6';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      // Ventanas cálidas iluminadas
+      ctx.fillStyle = '#ffd166';
+      ctx.fillRect(-21, 3, 9, 9);
+      ctx.fillRect(12, 3, 9, 9);
+      ctx.strokeStyle = '#ffffff';
+      ctx.lineWidth = 1;
+      ctx.strokeRect(-21, 3, 9, 9);
+      ctx.strokeRect(12, 3, 9, 9);
+
+      // Caramelos de colores en el tejado (Hansel y Gretel)
+      const candies = [
+        { dx: 0, dy: -20, c: '#ff4d4d' },
+        { dx: -11, dy: -11, c: '#2ecc71' },
+        { dx: 11, dy: -11, c: '#4cc9f0' },
+        { dx: 0, dy: -9, c: '#ffd166' }
+      ];
+      candies.forEach((cd, idx) => {
+        ctx.beginPath();
+        ctx.arc(cd.dx, cd.dy, 3.2, 0, Math.PI * 2);
+        ctx.fillStyle = cd.c;
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(255,255,255,0.85)';
+        ctx.lineWidth = 0.8;
+        ctx.stroke();
+      });
+
+      ctx.restore();
+    }
+
+    function drawGnomeVillager(u) {
+      ctx.save();
+      ctx.translate(u.x, u.y);
+
+      // Cuerpo / túnica
+      ctx.beginPath();
+      ctx.arc(0, 4, 7.5, 0, Math.PI * 2);
+      ctx.fillStyle = u.hatColor === '#d62828' ? '#2d6a4f' : '#9b2226';
+      ctx.fill();
+
+      // Cara
+      ctx.beginPath();
+      ctx.arc(0, -1, 5.2, 0, Math.PI * 2);
+      ctx.fillStyle = '#f8d5b0';
+      ctx.fill();
+
+      // Barba blanca de gnomo
+      ctx.beginPath();
+      ctx.moveTo(-4.5, 1);
+      ctx.lineTo(4.5, 1);
+      ctx.lineTo(0, 8.5);
+      ctx.closePath();
+      ctx.fillStyle = '#ffffff';
+      ctx.fill();
+
+      // Gorro puntiagudo rojo o verde
+      ctx.beginPath();
+      ctx.moveTo(-7, -3);
+      ctx.lineTo(7, -3);
+      ctx.lineTo(0, -15);
+      ctx.closePath();
+      ctx.fillStyle = u.hatColor || '#d62828';
+      ctx.fill();
+
+      // Borla blanca en la punta del gorro
+      ctx.beginPath();
+      ctx.arc(0, -15, 2, 0, Math.PI * 2);
+      ctx.fillStyle = '#ffffff';
+      ctx.fill();
+
+      ctx.restore();
+    }
+
+    function drawCandyCane(x, y, swingOffset) {
+      ctx.save();
+      ctx.translate(x + 10, y - 3 + swingOffset);
+      ctx.rotate(0.25);
+
+      // Tallo del bastón de caramelo
+      ctx.beginPath();
+      ctx.moveTo(0, 7);
+      ctx.lineTo(0, -4);
+      ctx.arc(3, -4, 3, Math.PI, 0, false);
+      ctx.strokeStyle = '#ffffff';
+      ctx.lineWidth = 3.2;
+      ctx.lineCap = 'round';
+      ctx.stroke();
+
+      // Rayas rojas
+      ctx.beginPath();
+      ctx.moveTo(0, 7);
+      ctx.lineTo(0, -4);
+      ctx.arc(3, -4, 3, Math.PI, 0, false);
+      ctx.strokeStyle = '#e63946';
+      ctx.lineWidth = 2.6;
+      ctx.setLineDash([2.5, 2.5]);
+      ctx.stroke();
+
+      ctx.restore();
+    }
+
+    function drawReindeerExtras(a, now) {
+      // Nariz roja brillante (Rodolfo el Reno)
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(a.x - 8, a.y - 2, 3, 0, Math.PI * 2);
+      ctx.fillStyle = '#ff1e1e';
+      ctx.shadowColor = '#ff2a2a';
+      ctx.shadowBlur = 7;
+      ctx.fill();
+      ctx.restore();
+
+      // Luces navideñas en las astas
+      const blink1 = Math.sin(now / 280 + a.id) > 0;
+      const blink2 = Math.cos(now / 280 + a.id) > 0;
+      ctx.beginPath();
+      ctx.arc(a.x - 5, a.y - 12, 2.1, 0, Math.PI * 2);
+      ctx.fillStyle = blink1 ? '#ffd166' : '#4cc9f0';
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.arc(a.x + 2, a.y - 12, 2.1, 0, Math.PI * 2);
+      ctx.fillStyle = blink2 ? '#2ecc71' : '#ff4d4d';
+      ctx.fill();
+    }
+
+    function drawSnowClearing(clearing) {
+      const points = clearing.contour;
+      if (points.length < 3) return;
+      const toCanvas = point => ({
+        x: clearing.x + point.x * clearing.rx,
+        y: clearing.y + point.y * clearing.ry
+      });
+      const first = toCanvas(points[0]);
+      const last = toCanvas(points[points.length - 1]);
+      ctx.beginPath();
+      ctx.moveTo((last.x + first.x) / 2, (last.y + first.y) / 2);
+      for (let i = 0; i < points.length; i++) {
+        const current = toCanvas(points[i]);
+        const next = toCanvas(points[(i + 1) % points.length]);
+        ctx.quadraticCurveTo(current.x, current.y, (current.x + next.x) / 2, (current.y + next.y) / 2);
+      }
+      const fill = ctx.createRadialGradient(clearing.x, clearing.y, 3, clearing.x, clearing.y, clearing.rx);
+      fill.addColorStop(0, `rgba(246, 251, 252, ${clearing.alpha})`);
+      fill.addColorStop(0.72, `rgba(229, 242, 247, ${clearing.alpha * 0.92})`);
+      fill.addColorStop(1, `rgba(204, 225, 235, ${clearing.alpha * 0.48})`);
+      ctx.fillStyle = fill;
+      ctx.fill();
+      ctx.strokeStyle = `rgba(222, 239, 246, ${clearing.alpha * 0.68})`;
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      clearing.sparkles.forEach(sparkle => {
+        ctx.beginPath();
+        ctx.arc(clearing.x + sparkle.x * clearing.rx, clearing.y + sparkle.y * clearing.ry, sparkle.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 255, 255, ${sparkle.alpha})`;
+        ctx.fill();
+      });
     }
 
     // --- RENDERIZADO ---
@@ -2708,6 +3431,13 @@
       const now = isMenuOpen ? menuOpenedAt : Date.now();
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+
+      // Claros nevados irregulares con textura fina (Modo Navidad)
+      if (IS_CHRISTMAS) {
+        ctx.save();
+        snowClearings.forEach(drawSnowClearing);
+        ctx.restore();
+      }
 
       // Cuadrícula suave de referencia en el Modo Editor
       if (isEditorMode) {
@@ -2730,8 +3460,39 @@
           ctx.beginPath(); ctx.arc(n.x, n.y, n.radius + 6, 0, Math.PI * 2);
           ctx.strokeStyle = '#d4af37'; ctx.lineWidth = 2; ctx.stroke();
         }
-        ctx.font = '30px Arial'; ctx.fillText(n.emoji, n.x, n.y);
+        if (IS_CHRISTMAS && n.type === 'TREE') {
+          drawChristmasTree(n.x, n.y, now, n.id);
+        } else {
+          ctx.font = '30px Arial'; ctx.fillText(n.emoji, n.x, n.y);
+        }
       });
+
+      // Regalos misteriosos en el mapa
+      gameObjects.gifts.forEach(g => {
+        if (g.selected) {
+          ctx.beginPath(); ctx.arc(g.x, g.y, g.radius + 6, 0, Math.PI * 2);
+          ctx.strokeStyle = '#ffe066'; ctx.lineWidth = 2.5; ctx.stroke();
+        }
+        const bob = g.falling ? 0 : Math.sin(now / 260 + g.id) * 2.5;
+        ctx.font = '24px Arial';
+        ctx.fillText(g.emoji, g.x, g.y + bob);
+      });
+
+      if (IS_CHRISTMAS && santaFlyby) {
+        ctx.save();
+        ctx.translate(santaFlyby.x, santaFlyby.y + Math.sin(now / 120) * 3);
+        ctx.rotate(Math.sin(now / 300) * 0.025);
+        if (santaFlyby.direction > 0) ctx.scale(-1, 1);
+        const spriteWidth = Math.min(210, canvas.width * 0.62);
+        const spriteHeight = spriteWidth * (santaSleighImage.naturalHeight / santaSleighImage.naturalWidth || 0.515);
+        ctx.shadowColor = 'rgba(20, 35, 25, 0.55)';
+        ctx.shadowBlur = 10;
+        ctx.shadowOffsetY = 4;
+        if (santaSleighImage.complete && santaSleighImage.naturalWidth > 0) {
+          ctx.drawImage(santaSleighImage, -spriteWidth / 2, -spriteHeight / 2, spriteWidth, spriteHeight);
+        }
+        ctx.restore();
+      }
 
       // Animales salvajes
       gameObjects.animals.forEach(a => {
@@ -2752,6 +3513,10 @@
 
         ctx.font = a.state === 'CARCASS' ? '26px Arial' : (a.animalType === 'ELEPHANT' ? '38px Arial' : '24px Arial');
         ctx.fillText(a.emoji, a.x, a.y - swingOffset);
+
+        if (IS_CHRISTMAS && a.animalType === 'DEER' && a.state !== 'CARCASS') {
+          drawReindeerExtras(a, now);
+        }
       });
 
       // Edificios
@@ -2760,7 +3525,13 @@
           ctx.beginPath(); ctx.arc(b.x, b.y, b.radius + 8, 0, Math.PI * 2);
           ctx.strokeStyle = '#00aaff'; ctx.lineWidth = 3; ctx.stroke();
         }
-        ctx.font = (b.type === 'TOWN_CENTER') ? '60px Arial' : '40px Arial'; ctx.fillText(b.emoji, b.x, b.y);
+
+        if (IS_CHRISTMAS && b.type === 'TOWN_CENTER') {
+          drawChocolateTownCenter(b.x, b.y, now);
+        } else {
+          ctx.font = (b.type === 'TOWN_CENTER') ? '60px Arial' : '40px Arial';
+          ctx.fillText(b.emoji, b.x, b.y);
+        }
 
         if (b.type === 'FOUNDATION') {
           ctx.fillStyle = 'rgba(0,0,0,0.5)'; ctx.fillRect(b.x - 20, b.y + 20, 40, 6);
@@ -2791,7 +3562,7 @@
       if (placingBuilding && !isMenuOpen && !isEditorMode) {
         const spec = BUILDING_SPECS[placingBuilding];
         ctx.globalAlpha = 0.5; ctx.font = '40px Arial';
-        let isBlocked = [].concat(gameObjects.nature, gameObjects.buildings, gameObjects.animals).some(obs => Math.hypot(mouse.x - obs.x, mouse.y - obs.y) < spec.radius + obs.radius);
+        let isBlocked = [].concat(gameObjects.nature, gameObjects.buildings, gameObjects.animals, gameObjects.gifts).some(obs => Math.hypot(mouse.x - obs.x, mouse.y - obs.y) < spec.radius + obs.radius);
         if (resources.wood < spec.cost || isBlocked) {
           ctx.fillStyle = 'red'; ctx.beginPath(); ctx.arc(mouse.x, mouse.y, spec.radius + 5, 0, Math.PI * 2); ctx.fill();
         }
@@ -2826,16 +3597,20 @@
             ctx.stroke();
 
             ctx.globalAlpha = 0.72;
-            let fontSize = '30px';
-            if (editorBrush.category === 'BUILDING') {
-              fontSize = editorBrush.type === 'TOWN_CENTER' ? '60px' : '40px';
-            } else if (editorBrush.category === 'UNIT') {
-              fontSize = '20px';
-            } else if (editorBrush.category === 'ANIMAL') {
-              fontSize = editorBrush.type === 'ELEPHANT' ? '38px' : '24px';
+            if (IS_CHRISTMAS && editorBrush.category === 'BUILDING' && editorBrush.type === 'TOWN_CENTER') {
+              drawChocolateTownCenter(mouse.x, mouse.y, now);
+            } else {
+              let fontSize = '30px';
+              if (editorBrush.category === 'BUILDING') {
+                fontSize = editorBrush.type === 'TOWN_CENTER' ? '60px' : '40px';
+              } else if (editorBrush.category === 'UNIT') {
+                fontSize = '20px';
+              } else if (editorBrush.category === 'ANIMAL') {
+                fontSize = editorBrush.type === 'ELEPHANT' ? '38px' : '24px';
+              }
+              ctx.font = `${fontSize} Arial`;
+              ctx.fillText(spec.emoji, mouse.x, mouse.y);
             }
-            ctx.font = `${fontSize} Arial`;
-            ctx.fillText(spec.emoji, mouse.x, mouse.y);
             ctx.restore();
           }
         }
@@ -2858,10 +3633,19 @@
         const swingOffset = isSwinging ? 4 : 0;
 
         if (u.type === 'CLUBMAN') {
-          ctx.font = '20px Arial'; ctx.fillText('💂', u.x, u.y);
-          ctx.font = '12px Arial'; ctx.fillText('🪵', u.x + 9, u.y - 4 + swingOffset);
+          if (IS_CHRISTMAS) {
+            ctx.font = '22px Arial'; ctx.fillText('🎅', u.x, u.y);
+            drawCandyCane(u.x, u.y, swingOffset);
+          } else {
+            ctx.font = '20px Arial'; ctx.fillText('💂', u.x, u.y);
+            ctx.font = '12px Arial'; ctx.fillText('🪵', u.x + 9, u.y - 4 + swingOffset);
+          }
         } else {
-          ctx.font = '20px Arial'; ctx.fillText('🧍', u.x, u.y);
+          if (IS_CHRISTMAS) {
+            drawGnomeVillager(u);
+          } else {
+            ctx.font = '20px Arial'; ctx.fillText('🧍', u.x, u.y);
+          }
 
           if (isSwinging) {
             ctx.font = '12px Arial'; ctx.fillText('🗡️', u.x + 9, u.y - 4 + swingOffset);
@@ -2896,7 +3680,8 @@
               ctx.restore();
             }
           } else if (u.carry) {
-            ctx.font = '12px Arial'; ctx.fillText(getCarryIcon(u.carry), u.x + 8, u.y - 8);
+            ctx.font = u.carry === 'GIFT' ? '15px Arial' : '12px Arial';
+            ctx.fillText(getCarryIcon(u.carry), u.x + 9, u.y - 8);
           }
 
           if (u.state === 'BUILDING') {
@@ -2905,12 +3690,27 @@
         }
       });
 
+      // Copos de nieve suaves cayendo (Modo Navidad)
+      if (IS_CHRISTMAS) {
+        ctx.save();
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.72)';
+        snowflakes.forEach(f => {
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fill();
+        });
+        ctx.restore();
+      }
+
       floatingTexts.forEach(ft => {
-        const age = (now - ft.createdAt) / 750;
-        ctx.globalAlpha = 1 - age; ctx.font = 'bold 14px Arial'; ctx.fillStyle = '#ff4444';
+        const age = (now - ft.createdAt) / 900;
+        ctx.globalAlpha = Math.max(0, 1 - age);
+        ctx.font = 'bold 14px Arial';
+        ctx.fillStyle = ft.color || '#ff4444';
         ctx.strokeStyle = '#000'; ctx.lineWidth = 3;
-        const drawY = ft.y - age * 20;
-        ctx.strokeText(ft.text, ft.x, drawY); ctx.fillText(ft.text, ft.x, drawY); ctx.globalAlpha = 1.0;
+        const drawY = ft.y - age * 22;
+        ctx.strokeText(ft.text, ft.x, drawY); ctx.fillText(ft.text, ft.x, drawY);
+        ctx.globalAlpha = 1.0;
       });
 
       if (attackTargeting && !isMenuOpen && !isEditorMode) { ctx.font = '18px Arial'; ctx.fillText('⚔️', mouse.x + 12, mouse.y - 12); }
